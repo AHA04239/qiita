@@ -1,6 +1,9 @@
 # IBM Cloud SG CLI Generator
 
 IBM Cloud Security Groupのルール追加用CLIコマンドを生成するExcelツールです。
+詳細は以下リンクを参照下さい。
+
+[IBM CloudのSecurity Groupにルールを追加するCLIコマンドを自動生成するExcelツールを作ってみた](https://qiita.com/sano_mochasa/items/1c37a8017d8871731809)
 
 ## 対応プロトコル
 - TCP
